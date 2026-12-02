@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Choo Yen Ching - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--Navigation Bar-->
+  <header class="header">
+    <nav class="nav container">
+      <h1 class="logo logo-text">ChooYenChing</h1>
+      <div id="menu-toggle" class="hamburger">&#9776;</div>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-content">
+        <div class="profile-pic">
+          <img src="images/myprofilepic.png" alt="Choo Yen Ching">
+        </div>
+        <div class="home-text">
+          <h2>Hello, I'm <span class="home-name">Choo Yen Ching</span></h2>
+          <p><span class="home-name"><strong>Welcome to my portfolio!</strong></span> <br>
+            I'm a third-year student of Sunway University. I'm currently pursuing a Bachelor of Science in Computer Science.</p>
+          <a href="#projects" class="btn btn-primary pulse">View My Projects</a>
+        </div>
+        <div class="scroll-down">
+          <a href="#about"><i class="fas fa-chevron-down bounce"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Introduction</h2>
+        <h2 class="section-description">About Me</h2>
+        
+        <div class="about-content">
+          <div class="about-description about-alignment">
+            <h3>Who I Am</h3>
+            <p>Hello! I'm a third-year student pursuing a Bachelor of Computer Science at Sunway University. I have a strong 
+              interest in understanding how technology works beneath the surface — from algorithms and data structures to software development and system architecture. 
+              I'm particularly drawn to the problem-solving nature of computer science and how it equips us to build efficient, real-world solutions.
+            </p>
+            <p>&nbsp;</p>
+            <p>
+              As I continue my studies, I aim to strengthen my foundation in both theoretical and practical aspects of computing, while gaining hands-on experience 
+              through projects and collaboration. I'm excited by how fast the field is evolving, and I'm eager to explore areas like artificial intelligence, cybersecurity, 
+              and application development in the near future.
+            </p>
+            <p>&nbsp;</p>
+            <p>
+              Outside of my academic interests, I also enjoy working on visually engaging websites and experimenting with 3D modelling as a creative outlet.
+              While design is not my primary focus, I find it rewarding to blend technical skills with creativity when time allows.
+            </p>    
+            <p>&nbsp;</p>    
+
+            <h3>My Interests</h3>
+            <div class="interests-grid">
+              <div class="interest-item">
+                <i class="fas fa-code"></i>
+                <p>Web Development</p>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-database"></i>
+                <p>Database Systems</p>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-robot"></i>
+                <p>AI & Machine Learning</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="education-timeline">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">2024 - Present</div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <div class="image-column">
+                      <img src="images/SunwayUniversityLogo.png" alt="Sunway University" class="timeline-img1">
+                      <img src="images/Lancaster.jpg" alt="Lancaster University" class="timeline-img1">
+                    </div>
+                    <div>
+                      <h4>Bachelor of Science (Honours) in Computer Science</h4>
+                      <p>Sunway University, Malaysia <br>
+                        Dual Degree Programme
+                      </p>
+                    </div>
+                  </div>
+                  <div>
+                    <p>Relavant Coursework :</p>
+                  </div>
+                  <div class="coursework">                  
+                    <div class="course-box">Computer Network</div>
+                    <div class="course-box">Database Management</div>
+                    <div class="course-box">Artificial Intelligence</div>
+                    <div class="course-box">Object-Oriented Programming</div>
+                    <div class="course-box">Cloud Computing</div>
+                    <div class="course-box">Web Development</div>
+                    <div class="course-box">Digital Image Processing</div>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2023 - 2024</div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <img src="images/SunwayCollege.jpg" alt="Sunway College" class="timeline-img">
+                    <div>
+                      <h4>Foundation in Science and Technology</h4>
+                      <p>Sunway College, Malaysia</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2018 - 2023</div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <img src="images/HighSchool.jpg" alt="SMJK Ave Maria Convent" class="timeline-img">
+                    <div>
+                      <h4>High School</h4>
+                      <p>SMJK Ave Maria Convent, Ipoh</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section light">
+      <div class="container">
+        <h2 class="section-title">Skills and Tools</h2>
+        <h2 class="section-description">What I Know</h2>
+        
+        <div class="skills-category">
+          <h3>Programming Languages</h3>
+          <div class="skills-row">
+            <div class="skill-card">
+              <img src="images/javascript.webp" alt="JavaScript">
+              <p>JavaScript</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/html5.webp" alt="HTML">
+              <p>HTML</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/css.png" alt="CSS">
+              <p>CSS</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/python.png" alt="Python">
+              <p>Python</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/java.png" alt="Java">
+              <p>Java</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/haskell.webp" alt="Haskell">
+              <p>Haskell</p>
+            </div>
+            <div class="skill-card">
+              <img src="images/scala2.png" alt="Scala">
+              <p>Scala</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skills-category">
+          <h3>Tools & Platforms</h3>
+          <div class="skills-row">
+            <div class="skill-cardsmall">
+              <img src="images/github2.webp" alt="GitHub">
+              <p>GitHub</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/git.webp" alt="Git">
+              <p>Git</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/oracle.png" alt="Oracle">
+              <p>Oracle</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/gnusim8085.png" alt="GNUSim8085">
+              <p>GNUSim8085</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/virtualbox.png" alt="VirtualBox">
+              <p>VirtualBox</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/vscode.png" alt="VSCode">
+              <p>VS Code</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/eclipse.svg" alt="Eclipse">
+              <p>Eclipse</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/anaconda.png" alt="Anaconda">
+              <p>Anaconda</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/spyder2.png" alt="Spyder">
+              <p>Spyder</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/intellij.webp" alt="IntelliJ IDEA">
+              <p>IntelliJ IDEA</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/codex.webp" alt="Codex">
+              <p>Codex</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/aws2.png" alt="AWS">
+              <p>AWS</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/figma.png" alt="Figma">
+              <p>Figma</p>
+            </div>
+            <div class="skill-cardsmall">
+              <img src="images/blender.png" alt="Blender">
+              <p>Blender</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <h2 class="section-description">Things I've Created</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+             <img src="images/Project1.png" alt="Portfolio Website">
+              <div class="project-card-content">              
+                <h3>Portfolio Website</h3>
+                <p>A website created for university project, tracking thesis writing journey. Included HTML and CSS for specific animations.</p>
+                <a href="https://sites.google.com/view/aiimproveshealthcare/home" target="_blank" class="btn btn-secondary btn-medium"><i class="fas fa-external-link-alt me"></i> Live Demo</a>
+              </div>            
+          </div>
+          <!-- <div class="project-card">
+             <img src="images/Project2.png" alt="Inventory Management System">
+              <div class="project-card-content">              
+                <h3>Inventory Management System</h3>
+                <p>An inventory management system created with Python, allows users update products and monitor stock level.</p>
+                <a href="https://github.com/ccyc1799/Inventory_Management_System" target="_blank" class="btn btn-secondary btn-medium"><i class="fab fa-github"></i> Source Code</a>
+              </div>            
+          </div> -->
+          <div class="project-card">
+             <img src="images/microfinance.png" alt="Microfinance Loan Tracker">
+              <div class="project-card-content">              
+                <h3>Microfinance Loan Tracker</h3>
+                <p>A loan tracker developed using Scala and ScalaFX, applying object-oriented programming and GUI design techniques to manage loan records and repayment tracking.</p>
+                <a href="https://github.com/ccyc1799/Microfinance-Loan-Tracker" target="_blank" class="btn btn-secondary btn-medium"><i class="fab fa-github"></i> Source Code</a>
+              </div>            
+          </div>
+          <div class="project-card">
+             <img src="images/Project3.png" alt="EduMaster Online Learning Platform">
+              <div class="project-card-content">              
+                <h3>EduMaster Online Learning Platform</h3>
+                <p>An interactive online learning platform built with HTML, CSS, and JavaScript. It features a responsive front-end design along with functional components such as login, signup, and contact forms.</p>
+                <a href="https://github.com/ccyc1799/EduMaster_Website" target="_blank" class="btn btn-secondary btn-medium"><i class="fab fa-github"></i> Source Code</a>
+              </div>            
+          </div>
+          <div class="project-card">
+             <img src="images/Project4.png" alt="Tic-Tac-Toe">
+              <div class="project-card-content">              
+                <h3>Tic-Tac-Toe</h3>
+                <p>A browser-based Tic-Tac-Toe game designed with HTML, CSS, and JavaScript. Featured dynamic logic for turn-taking and win detection that delivers smooth and competitive gameplay.</p>
+                <a href="https://github.com/ccyc1799/Tic_Tac_Toe" target="_blank" class="btn btn-secondary btn-medium"><i class="fab fa-github"></i> Source Code</a>
+                <a href="https://ccyc1799.github.io/Tic_Tac_Toe/" target="_blank" class="btn btn-secondary btn-medium"><i class="fas fa-external-link-alt me"></i> Live Demo</a>
+              </div>            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section light">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <h2 class="section-description">What I've Earned</h2>
+        <div class="achievements-row">
+          <div class="achievement-card">
+            <div class="achievement-img-container">
+              <img src="images/NetworkingCert.png" alt="Networking Cert">
+            </div>
+            <h3>Networking Certification</h3>
+            <p>Completed network fundamentals program</p>
+          </div>
+          <div class="achievement-card">
+            <div class="achievement-img-container">
+              <img src="images/CybersecurityCert.png" alt="Cybersecurity Cert">
+            </div>
+            <h3>Cybersecurity Certification</h3>
+            <p>Completed course which covered threats and defense fundamentals</p>
+          </div>
+          <div class="achievement-card">
+            <div class="achievement-img-container">
+              <img src="images/EthicalHackerCert.png" alt="Ethical Hacker Cert">
+            </div>
+            <h3>Ethical Hacker Certification</h3>
+            <p>Completed course focused on penetration testing techniques</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <h2 class="section-description">Send a Message</h2>
+        <div class="contact-wrapper">
+          <div class="contact-container">
+            <!-- Contact info -->
+            <div class="contact-frame">
+              <div class="contact-card">
+                <div class="contact-content">
+                  <div class="contact-row">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                      <h3>Email</h3>
+                      <p>chloechooyenching@gmail.com</p>
+                    </div>
+                    <a href="mailto:chloechooyenching@gmail.com" class="btn btn-secondary btn-small">Send Email</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-content">
+                  <div class="contact-row">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                      <h3>Phone</h3>
+                      <p>+60 18-268 8798</p>
+                    </div>
+                    <a href="tel:+60182688798" class="btn btn-secondary btn-small">Call Now</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-content">
+                  <div class="contact-row">
+                    <i class="fab fa-linkedin"></i>
+                    <div>
+                      <h3>LinkedIn</h3>
+                      <p>linkedin.com/in/choo-yen-ching</p>
+                    </div>
+                    <a href="https://www.linkedin.com/in/choo-yen-ching-155347376/" target="_blank" class="btn btn-secondary btn-small">Connect</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-content">
+                  <div class="contact-row">
+                    <i class="fab fa-instagram"></i>
+                    <div>
+                      <h3>Instagram</h3>
+                      <p>@c_cyyc</p>
+                    </div>
+                    <a href="https://www.instagram.com/c_cyyc/" target="_blank" class="btn btn-secondary btn-small">Follow</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Form -->
+          <div class="contact-form-container">
+            <div class="contact-form-frame">
+              <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                  <input type="text" id="name" placeholder="Your Name" required />
+                </div>
+                <div class="form-group">
+                  <input type="email" id="email" placeholder="Your Email" required />
+                </div>
+                <div class="form-group">
+                  <textarea id="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Choo Yen Ching | All Rights Reserved</p>
+      <div class="social-links">
+        <a href="https://github.com/ccyc1799" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/choo-yen-ching-155347376/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/c_cyyc/" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+  
+  <script src="script.js"></script>
+</body>
+</html>
